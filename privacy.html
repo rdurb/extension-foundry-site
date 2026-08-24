@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChatBroom Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; --paper:#f6f8f7; --ink:#16211e; --muted:#5d6b66; --line:#d8e0dd; --accent:#0e8a6d;
+    font-family: 'Avenir Next', 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif; }
+  @media (prefers-color-scheme: dark) { :root { --paper:#101816; --ink:#e8efec; --muted:#8fa39c; --line:#263531; --accent:#2fb08d; } }
+  body { margin:0; background:var(--paper); color:var(--ink); line-height:1.6; }
+  main { max-width:680px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  h1 { font-size:1.6rem; letter-spacing:-0.02em; }
+  h2 { font-size:1.1rem; margin-top:2rem; }
+  a { color:var(--accent); }
+  footer { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--line); color:var(--muted); font-size:.85rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>ChatBroom Privacy Policy</h1>
+  <p><em>Effective August 23, 2026.</em></p>
+
+  <h2>The short version</h2>
+  <p>ChatBroom collects nothing. There is no telemetry, no analytics, no error reporting, and no ChatBroom server. Your conversations never leave your browser.</p>
+
+  <h2>What ChatBroom accesses</h2>
+  <p>ChatBroom talks to exactly two services:</p>
+  <ul>
+    <li><strong>chatgpt.com</strong> — using your existing logged-in session, to list your conversations and perform the actions you ask for (archive, delete, export). These requests are identical in kind to the ones the ChatGPT website itself makes. ChatBroom never sees your ChatGPT password; your session token is held in memory only and never stored or transmitted anywhere else.</li>
+    <li><strong>extensionpay.com</strong> — to check whether you've purchased Pro and to handle checkout. Payment is processed by ExtensionPay and Stripe; ChatBroom never sees your card details. See <a href="https://extensionpay.com/privacy" rel="noreferrer">ExtensionPay's privacy policy</a>.</li>
+  </ul>
+
+  <h2>What ChatBroom stores on your device</h2>
+  <ul>
+    <li>Your selection, sort, and filter state (session-scoped)</li>
+    <li>Saved Rules and Sweep checkpoints, so interrupted Sweeps resume</li>
+    <li>During an export only: the conversations being exported, deleted from local storage once your zip download completes</li>
+    <li>ExtensionPay's cached license record</li>
+  </ul>
+  <p>All of this lives in your browser's extension storage on your device. None of it is transmitted to us — we have no server to send it to.</p>
+
+  <h2>What ChatBroom never does</h2>
+  <ul>
+    <li>No injecting anything into chatgpt.com pages</li>
+    <li>No reading conversations beyond what you ask it to act on</li>
+    <li>No selling, sharing, or transmitting data to third parties</li>
+    <li>No tracking pixels, fingerprinting, or usage analytics of any kind</li>
+  </ul>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy ever changes, the change will be visible in the extension's listing and on this page before it takes effect. Questions: <a href="mailto:extensionfoundry@gmail.com">extensionfoundry@gmail.com</a>.</p>
+
+  <footer>© 2026 Extension Foundry · <a href="./index.html">extensionfoundry home</a></footer>
+</main>
+</body>
+</html>
